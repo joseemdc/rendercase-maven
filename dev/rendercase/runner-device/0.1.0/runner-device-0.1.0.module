@@ -1,0 +1,97 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.rendercase",
+    "module": "runner-device",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.rendercase",
+          "module": "sdk",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "runner-device-0.1.0.aar",
+          "url": "runner-device-0.1.0.aar",
+          "size": 14127,
+          "sha512": "3446b6a5725a413570c29991e2a4f2846be06b4ff9c5b2d9587db1b8560c363b6681d1b2b3d42b492fd6fbf5744f0c913fdc98dc81efceb915723b14705df94a",
+          "sha256": "4a041f9f069c736182c2bb49159bc8e40324a4b7e77b8dc07c2c3d2e827d5a1c",
+          "sha1": "dc13c59e467a36b4367a63575e5b74f41adb7b1b",
+          "md5": "4967245d0194fd02152a21c9999921fd"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "dev.rendercase",
+          "module": "capture-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "dev.rendercase",
+          "module": "sdk",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "runner-device-0.1.0.aar",
+          "url": "runner-device-0.1.0.aar",
+          "size": 14127,
+          "sha512": "3446b6a5725a413570c29991e2a4f2846be06b4ff9c5b2d9587db1b8560c363b6681d1b2b3d42b492fd6fbf5744f0c913fdc98dc81efceb915723b14705df94a",
+          "sha256": "4a041f9f069c736182c2bb49159bc8e40324a4b7e77b8dc07c2c3d2e827d5a1c",
+          "sha1": "dc13c59e467a36b4367a63575e5b74f41adb7b1b",
+          "md5": "4967245d0194fd02152a21c9999921fd"
+        }
+      ]
+    }
+  ]
+}

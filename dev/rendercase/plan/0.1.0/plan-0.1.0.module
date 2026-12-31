@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.rendercase",
+    "module": "plan",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "plan-0.1.0.jar",
+          "url": "plan-0.1.0.jar",
+          "size": 67289,
+          "sha512": "11d927e775364d8bff985c9fb4bf9c200205421f36dd5a68a61080aa4a2cdf53be8e65a451785eb68ed35e91f57fb02a593194e35c3db6d062a402f07dba4a12",
+          "sha256": "f63b481d859e185963e39940d3cc22fae68362de9760b87d4457ee45428dcaff",
+          "sha1": "d6c442666ab6b8ecc974663d6ad3cadf8679aa17",
+          "md5": "2cda42be37a671d6bd485bb552e15e98"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "plan-0.1.0.jar",
+          "url": "plan-0.1.0.jar",
+          "size": 67289,
+          "sha512": "11d927e775364d8bff985c9fb4bf9c200205421f36dd5a68a61080aa4a2cdf53be8e65a451785eb68ed35e91f57fb02a593194e35c3db6d062a402f07dba4a12",
+          "sha256": "f63b481d859e185963e39940d3cc22fae68362de9760b87d4457ee45428dcaff",
+          "sha1": "d6c442666ab6b8ecc974663d6ad3cadf8679aa17",
+          "md5": "2cda42be37a671d6bd485bb552e15e98"
+        }
+      ]
+    }
+  ]
+}

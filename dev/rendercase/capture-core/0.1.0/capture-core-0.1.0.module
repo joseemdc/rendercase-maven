@@ -1,0 +1,111 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.rendercase",
+    "module": "capture-core",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.rendercase",
+          "module": "plan",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "dev.rendercase",
+          "module": "sdk",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "capture-core-0.1.0.aar",
+          "url": "capture-core-0.1.0.aar",
+          "size": 132178,
+          "sha512": "bac9c14e9f8c8f28007eb35624dc25dbbb6c8be90a260165a64c4e56b1c1324ec56f43f5f1731b7a76dbdabbcb54bec8a314c45c0134936778f5b99142686be0",
+          "sha256": "5759eb647a9fd4b95d2f3b695c9ebf768afd413b8e5d1dcee1b8b3b2ccfc00be",
+          "sha1": "a9c590df80da0c7289eba12fd52c9524d75b3363",
+          "md5": "c3dfbe3ed2fbb9a434655724cebce7ff"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "dev.rendercase",
+          "module": "plan",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "dev.rendercase",
+          "module": "sdk",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "capture-core-0.1.0.aar",
+          "url": "capture-core-0.1.0.aar",
+          "size": 132178,
+          "sha512": "bac9c14e9f8c8f28007eb35624dc25dbbb6c8be90a260165a64c4e56b1c1324ec56f43f5f1731b7a76dbdabbcb54bec8a314c45c0134936778f5b99142686be0",
+          "sha256": "5759eb647a9fd4b95d2f3b695c9ebf768afd413b8e5d1dcee1b8b3b2ccfc00be",
+          "sha1": "a9c590df80da0c7289eba12fd52c9524d75b3363",
+          "md5": "c3dfbe3ed2fbb9a434655724cebce7ff"
+        }
+      ]
+    }
+  ]
+}
